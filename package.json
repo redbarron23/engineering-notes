@@ -1,0 +1,11 @@
+{
+  "name": "engineering-notes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test benchmarks/finance/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

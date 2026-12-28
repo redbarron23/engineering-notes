@@ -1,0 +1,308 @@
+{
+  "startedAt": "2026-12-28T19:00:53.638Z",
+  "baseURL": "http://127.0.0.1:18080/v1",
+  "settings": {
+    "temperature": 0,
+    "maxTokens": 2048,
+    "repetitions": 2,
+    "reasoning": "model default",
+    "concurrency": 1
+  },
+  "prompts": [
+    {
+      "id": "compound-interest",
+      "prompt": "Educational finance exercise. A deposit of $10,000 earns 5% interest compounded annually for five years. No contributions, withdrawals, fees, or taxes. Calculate the ending balance and total interest earned. Show the formula and round dollar amounts to two decimal places. Answer in at most 75 words."
+    },
+    {
+      "id": "financial-ratios",
+      "prompt": "Educational finance exercise. A fictional company has current assets of $240,000, current liabilities of $160,000, revenue of $300,000, and net profit of $45,000. Calculate its current ratio and net profit margin. Show both formulas and briefly explain what each measures without making an investment recommendation. Answer in at most 75 words."
+    },
+    {
+      "id": "bond-prices",
+      "prompt": "Educational finance exercise. Consider an existing fixed-rate bond with unchanged promised payments and unchanged credit risk. Explain what generally happens to its market price when market interest rates rise, and why. Distinguish its fixed coupon payment from its market yield. Do not give investment advice. Answer in at most 75 words."
+    }
+  ],
+  "warmups": [
+    {
+      "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "prompt": "Reply with exactly OK.",
+      "firstTokenMs": 348.801292,
+      "firstAnswerMs": 348.80449999999996,
+      "totalMs": 379.754708,
+      "usage": {
+        "prompt_tokens": 11,
+        "completion_tokens": 3,
+        "total_tokens": 14,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 0,
+      "answer": "OK.",
+      "effectiveTokensPerSecond": 7.899836227968502
+    },
+    {
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "prompt": "Reply with exactly OK.",
+      "firstTokenMs": 2207.9018749999996,
+      "firstAnswerMs": 2730.029917,
+      "totalMs": 2772.135458999999,
+      "usage": {
+        "prompt_tokens": 57,
+        "completion_tokens": 15,
+        "total_tokens": 72,
+        "prompt_tokens_details": {
+          "cached_tokens": 55
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 44,
+      "answer": "\n\nOK",
+      "effectiveTokensPerSecond": 5.410990992991011
+    }
+  ],
+  "runs": [
+    {
+      "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "topic": "compound-interest",
+      "repetition": 1,
+      "firstTokenMs": 86.60508399999998,
+      "firstAnswerMs": 86.607417,
+      "totalMs": 1746.622084,
+      "usage": {
+        "prompt_tokens": 75,
+        "completion_tokens": 148,
+        "total_tokens": 223,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 0,
+      "answer": "The formula for compound interest is A = P(1 + r/n)^(nt), where A is the ending balance, P is the principal ($10,000), r is the annual interest rate (0.05), n is the number of times interest is compounded per year (1, since it's compounded annually), and t is the time in years (5).\n\nSo, A = 10000(1 + 0.05/1)^(1*5) = 13330.25\n\nTotal interest earned is the ending balance minus the initial deposit, which is 3330.25.",
+      "effectiveTokensPerSecond": 84.73498723951779
+    },
+    {
+      "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "topic": "compound-interest",
+      "repetition": 2,
+      "firstTokenMs": 48.39108299999998,
+      "firstAnswerMs": 48.423791000000165,
+      "totalMs": 2779.37425,
+      "usage": {
+        "prompt_tokens": 75,
+        "completion_tokens": 148,
+        "total_tokens": 223,
+        "prompt_tokens_details": {
+          "cached_tokens": 74
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 0,
+      "answer": "The formula for compound interest is A = P(1 + r/n)^(nt), where A is the ending balance, P is the principal ($10,000), r is the annual interest rate (0.05), n is the number of times interest is compounded per year (1, since it's compounded annually), and t is the time in years (5).\n\nSo, A = 10000(1 + 0.05/1)^(1*5) = 13330.25\n\nTotal interest earned is the ending balance minus the initial deposit, which is 3330.25.",
+      "effectiveTokensPerSecond": 53.249395974651485
+    },
+    {
+      "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "topic": "financial-ratios",
+      "repetition": 1,
+      "firstTokenMs": 115.61458299999958,
+      "firstAnswerMs": 115.61904099999992,
+      "totalMs": 1461.635875,
+      "usage": {
+        "prompt_tokens": 98,
+        "completion_tokens": 119,
+        "total_tokens": 217,
+        "prompt_tokens_details": {
+          "cached_tokens": 9
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 0,
+      "answer": "Current Ratio (CR) = Current Assets / Current Liabilities\n\nNet Profit Margin (NPM) = Net Profit / Revenue\n\nThe Current Ratio measures a company's ability to pay its short-term debts using its current assets. A higher ratio indicates better liquidity.\n\nThe Net Profit Margin shows how much net income is generated for every dollar of revenue. A higher margin indicates more efficient use of sales to generate profit. Neither ratio provides an investment recommendation, but they can help assess a company's financial health.",
+      "effectiveTokensPerSecond": 81.4156261729687
+    },
+    {
+      "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "topic": "financial-ratios",
+      "repetition": 2,
+      "firstTokenMs": 105.50374999999985,
+      "firstAnswerMs": 105.50650000000041,
+      "totalMs": 1380.8694999999998,
+      "usage": {
+        "prompt_tokens": 98,
+        "completion_tokens": 119,
+        "total_tokens": 217,
+        "prompt_tokens_details": {
+          "cached_tokens": 97
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 0,
+      "answer": "Current Ratio (CR) = Current Assets / Current Liabilities\n\nNet Profit Margin (NPM) = Net Profit / Revenue\n\nThe Current Ratio measures a company's ability to pay its short-term debts using its current assets. A higher ratio indicates better liquidity.\n\nThe Net Profit Margin shows how much net income is generated for every dollar of revenue. A higher margin indicates more efficient use of sales to generate profit. Neither ratio provides an investment recommendation, but they can help assess a company's financial health.",
+      "effectiveTokensPerSecond": 86.17758593407996
+    },
+    {
+      "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "topic": "bond-prices",
+      "repetition": 1,
+      "firstTokenMs": 83.19016600000032,
+      "firstAnswerMs": 83.19329099999959,
+      "totalMs": 1020.9600410000003,
+      "usage": {
+        "prompt_tokens": 74,
+        "completion_tokens": 84,
+        "total_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 8
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 0,
+      "answer": "When market interest rates rise, the market price of an existing fixed-rate bond generally decreases. This is because new bonds with higher yields offer better returns, making the existing bond less attractive. The fixed coupon payment is the periodic payment the bond issuer makes to the bondholder, while the market yield is the rate of return an investor expects to earn on the bond, which changes with market conditions.",
+      "effectiveTokensPerSecond": 82.2755021026332
+    },
+    {
+      "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "topic": "bond-prices",
+      "repetition": 2,
+      "firstTokenMs": 47.83675000000039,
+      "firstAnswerMs": 47.840000000000146,
+      "totalMs": 983.6704160000008,
+      "usage": {
+        "prompt_tokens": 74,
+        "completion_tokens": 84,
+        "total_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 73
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 0,
+      "answer": "When market interest rates rise, the market price of an existing fixed-rate bond generally decreases. This is because new bonds with higher yields offer better returns, making the existing bond less attractive. The fixed coupon payment is the periodic payment the bond issuer makes to the bondholder, while the market yield is the rate of return an investor expects to earn on the bond, which changes with market conditions.",
+      "effectiveTokensPerSecond": 85.39445594142981
+    },
+    {
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "topic": "compound-interest",
+      "repetition": 1,
+      "firstTokenMs": 301.28783399999884,
+      "firstAnswerMs": 8094.78125,
+      "totalMs": 12290.0465,
+      "usage": {
+        "prompt_tokens": 118,
+        "completion_tokens": 296,
+        "total_tokens": 414,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 368,
+      "answer": "\n\nFormula: \\(A = P(1+r)^t\\)\n\n\\(A = 10{,}000(1.05)^5 = 12{,}762.82\\)\n\nEnding balance: **$12,762.82**  \nTotal interest: \\(12{,}762.82 - 10{,}000 = \\) **$2,762.82**",
+      "effectiveTokensPerSecond": 24.084530518253125
+    },
+    {
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "topic": "compound-interest",
+      "repetition": 2,
+      "firstTokenMs": 153.37345800000185,
+      "firstAnswerMs": 7896.293583000002,
+      "totalMs": 12056.064125,
+      "usage": {
+        "prompt_tokens": 118,
+        "completion_tokens": 296,
+        "total_tokens": 414,
+        "prompt_tokens_details": {
+          "cached_tokens": 117
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 368,
+      "answer": "\n\nFormula: \\(A = P(1+r)^t\\)\n\n\\(A = 10{,}000(1.05)^5 = 12{,}762.82\\)\n\nEnding balance: **$12,762.82**  \nTotal interest: \\(12{,}762.82 - 10{,}000 = \\) **$2,762.82**",
+      "effectiveTokensPerSecond": 24.551959655407025
+    },
+    {
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "topic": "financial-ratios",
+      "repetition": 1,
+      "firstTokenMs": 353.7552910000013,
+      "firstAnswerMs": 17365.791707999997,
+      "totalMs": 21351.633125,
+      "usage": {
+        "prompt_tokens": 141,
+        "completion_tokens": 520,
+        "total_tokens": 661,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 1114,
+      "answer": "\n\nCurrent ratio = Current assets ÷ Current liabilities = $240,000 ÷ $160,000 = 1.5. It measures short-term liquidity: ability to cover near-term debts.\n\nNet profit margin = Net profit ÷ Revenue = $45,000 ÷ $300,000 = 0.15, or 15%. It measures profitability: share of revenue retained as profit.",
+      "effectiveTokensPerSecond": 24.354108978724785
+    },
+    {
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "topic": "financial-ratios",
+      "repetition": 2,
+      "firstTokenMs": 136.37287500000093,
+      "firstAnswerMs": 17035.14312500001,
+      "totalMs": 20974.436542000003,
+      "usage": {
+        "prompt_tokens": 141,
+        "completion_tokens": 520,
+        "total_tokens": 661,
+        "prompt_tokens_details": {
+          "cached_tokens": 140
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 1114,
+      "answer": "\n\nCurrent ratio = Current assets ÷ Current liabilities = $240,000 ÷ $160,000 = 1.5. It measures short-term liquidity: ability to cover near-term debts.\n\nNet profit margin = Net profit ÷ Revenue = $45,000 ÷ $300,000 = 0.15, or 15%. It measures profitability: share of revenue retained as profit.",
+      "effectiveTokensPerSecond": 24.79208435271824
+    },
+    {
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "topic": "bond-prices",
+      "repetition": 1,
+      "firstTokenMs": 297.7562500000058,
+      "firstAnswerMs": 17956.652000000002,
+      "totalMs": 21455.178875000012,
+      "usage": {
+        "prompt_tokens": 115,
+        "completion_tokens": 524,
+        "total_tokens": 639,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 1627,
+      "answer": "\n\nWhen market interest rates rise, the bond’s price generally falls. Its promised cash flows are unchanged, but investors discount them at a higher required return, lowering present value. The coupon payment is fixed by the bond’s terms (e.g., 5% of face value). The market yield is the current return implied by its price; it rises with market rates, causing the price to adjust downward. This is not investment advice.",
+      "effectiveTokensPerSecond": 24.423007752714422
+    },
+    {
+      "model": "mlx-community/Qwen3.8-27B-4bit",
+      "topic": "bond-prices",
+      "repetition": 2,
+      "firstTokenMs": 167.19933299999684,
+      "firstAnswerMs": 17672.123374999996,
+      "totalMs": 21140.128958,
+      "usage": {
+        "prompt_tokens": 115,
+        "completion_tokens": 524,
+        "total_tokens": 639,
+        "prompt_tokens_details": {
+          "cached_tokens": 114
+        }
+      },
+      "finishReason": "stop",
+      "reasoningCharacters": 1627,
+      "answer": "\n\nWhen market interest rates rise, the bond’s price generally falls. Its promised cash flows are unchanged, but investors discount them at a higher required return, lowering present value. The coupon payment is fixed by the bond’s terms (e.g., 5% of face value). The market yield is the current return implied by its price; it rises with market rates, causing the price to adjust downward. This is not investment advice.",
+      "effectiveTokensPerSecond": 24.78698219112349
+    }
+  ],
+  "completedAt": "2026-12-28T19:02:55.464Z"
+}
