@@ -8,6 +8,8 @@ Follow-up to the [Mistral versus Qwen finance comparison](../2026-12-28-finance-
 
 Does disabling Qwen's reasoning reduce the wait for a visible answer while preserving correctness on the same three educational finance tasks?
 
+Model choice for this round, and the options considered (Ministral 14B, Phi-4, Gemma 4 MoE, a smaller Qwen), are recorded in the home-lab decision record [ADR 0001: model selection for the local finance benchmark](https://github.com/redbarron23/home-ai-lab/blob/main/docs/adr/0001-model-selection-finance-benchmark.md). Decision point: 2027-01-04.
+
 ## Planned comparison
 
 - Use the same Qwen model and revision on the same Mac Studio and MLX runtime for both modes.

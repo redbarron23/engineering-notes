@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test benchmarks/finance/*.test.mjs"
+    "test": "node --test benchmarks/finance/*.test.mjs benchmarks/k8s-cpu/*.test.mjs"
   },
   "engines": {
     "node": ">=22"

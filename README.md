@@ -6,6 +6,7 @@ Full write-ups, measurements, and reproducible examples behind my LinkedIn posts
 | --- | --- | --- |
 | 2026-12-28 | [Finance speed comparison: Mistral 7B vs Qwen 27B](posts/2026-12-28-finance-model-comparison/README.md) | [Raw results](posts/2026-12-28-finance-model-comparison/results.json) · [Benchmark code](benchmarks/finance/README.md) |
 | Planned | [Qwen finance comparison: reasoning enabled versus disabled](posts/planned-qwen-reasoning-comparison/README.md) | Experiment outline; results pending |
+| Planned | [When two features move together: pods, traffic and collinearity](posts/planned-k8s-cpu-collinearity/README.md) | [Simulation, fit and cluster scripts](benchmarks/k8s-cpu/README.md) · [Two-day study plan](posts/planned-k8s-cpu-collinearity/LEARNING.md) · real measurements pending |
 
 The finance comparison follows [my earlier LinkedIn post about hidden LLM tokens](https://www.linkedin.com/posts/jhourihane_llmops-mlops-cloudarchitecture-share-7536135419546157057-eAMP/).
 

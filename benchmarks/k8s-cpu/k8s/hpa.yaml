@@ -1,0 +1,16 @@
+# Used only in the "autoscaled" experiment, to produce production-like data
+# where pods follow traffic.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: cpu-app
+  namespace: cpu-lab
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: cpu-app}
+  minReplicas: 1
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target: {type: Utilization, averageUtilization: 60}
