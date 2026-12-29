@@ -24,6 +24,10 @@ All three agree while the pattern holds and disagree as soon as it breaks.
 
 Real autoscalers never match traffic exactly, so collinearity is rarely perfect. With one simulated day (24 hourly rows, 5% jitter in requests per pod, 0.02 cores of noise), the per-request weight is still learned, but the per-pod weight is poorly determined: least squares gave 0.022 (true 0.05) and the 90% bootstrap range ran from −0.04 to 0.07. The same number of rows from a load test at fixed pod counts gave 0.054, with a range of 0.050–0.058. Reproduce with the [simulation and fit scripts](../../benchmarks/k8s-cpu/README.md).
 
+![Simulated: autoscaled data fits almost any pod-cost guess; load-test data has a clear minimum at the true value](collinearity-linkedin.png)
+
+Chart for the LinkedIn post, from the same simulated data (seed 1, 24 rows each). Regenerate with `python3 make_chart.py` (needs numpy and matplotlib).
+
 ## Planned real measurement
 
 Run the [cluster experiment](../../benchmarks/k8s-cpu/README.md#2-real-measurements-on-a-local-cluster) twice: once with the HPA on (production-like data) and once as a designed load test (1, 2 and 4 pods × 20–400 requests/s). Fit both and compare the weights, their bootstrap ranges and the prediction at the HPA maximum. Record the machine, cluster type, Kubernetes and metrics-server versions.
