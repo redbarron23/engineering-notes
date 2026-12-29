@@ -47,10 +47,10 @@ The app ([k8s/app.py](k8s/app.py)) burns a fixed number of SHA-256 rounds per re
 ```sh
 cd benchmarks/k8s-cpu
 ./collect.sh setup
-./collect.sh designed ../../posts/planned-k8s-cpu-collinearity/designed.csv     # ~25 min
-./collect.sh autoscaled ../../posts/planned-k8s-cpu-collinearity/autoscaled.csv # ~30 min, HPA on
-node fit.mjs ../../posts/planned-k8s-cpu-collinearity/designed.csv
-node fit.mjs ../../posts/planned-k8s-cpu-collinearity/autoscaled.csv
+./collect.sh designed ../../posts/2026-12-30-k8s-cpu-collinearity/designed.csv     # ~25 min
+./collect.sh autoscaled ../../posts/2026-12-30-k8s-cpu-collinearity/autoscaled.csv # ~30 min, HPA on
+node fit.mjs ../../posts/2026-12-30-k8s-cpu-collinearity/designed.csv
+node fit.mjs ../../posts/2026-12-30-k8s-cpu-collinearity/autoscaled.csv
 ./collect.sh teardown
 ```
 

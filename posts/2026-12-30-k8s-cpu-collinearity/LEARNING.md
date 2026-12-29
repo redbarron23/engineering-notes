@@ -1,6 +1,6 @@
-# Study plan: linear models with more than one feature (two short sessions)
+# Study plan: linear models with more than one feature
 
-Review before posting the collinearity part. About 2 hours a day. Each block: read the idea, run the command, answer the check questions without looking. All commands run from `benchmarks/k8s-cpu` and need only Node.js.
+Two sessions of about 2 hours.  Each block: read the idea, run the command, answer the check questions without looking. All commands run from `benchmarks/k8s-cpu` and need only Node.js.
 
 ## Day 1: the model and how it learns (about 2 hours)
 
